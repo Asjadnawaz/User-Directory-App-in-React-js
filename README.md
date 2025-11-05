@@ -7,5 +7,5 @@ A simple Directory App built with React. It fetches data from an API and include
 - **useMemo** – Used in `SearchBar.jsx` to filter the list and return the filtered results.
 
 ## Challenges Faced
-1. Working without AI help made debugging harder, especially when errors pointed to lines that didn’t show any issues.  
+1. Working without AI help made debugging harder, especially when errors pointed to lines that didn’t show any issues and nothing written on that line.  
 2. Nested ternary operators were difficult to write since I’m not very used to them.
